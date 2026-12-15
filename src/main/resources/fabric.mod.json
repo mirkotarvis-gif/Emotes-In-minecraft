@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "emotewheel",
+  "version": "${version}",
+  "name": "Emote Wheel",
+  "description": "Fortnite-style emote wheel (default key B) with smooth 3D dances. Other players with the mod see your emotes on servers running the EmoteWheel Paper plugin.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "icon": "assets/emotewheel/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.emotewheel.EmoteWheelClient"
+    ],
+    "modmenu": [
+      "dev.emotewheel.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "player_animation_library": "*",
+    "bendable_cuboids": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

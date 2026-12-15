@@ -1,0 +1,14 @@
+pluginManagement {
+	repositories {
+		// Google's mirror of Maven Central (avoids "429 Too Many Requests" on GitHub)
+		maven { url = 'https://maven-central.storage-download.googleapis.com/maven2/' }
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		gradlePluginPortal()
+		mavenCentral()
+	}
+}
+
+rootProject.name = 'emotewheel'
